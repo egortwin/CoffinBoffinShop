@@ -345,8 +345,9 @@ class ShopApp {
         const config = window.BOX_CONFIGURATOR_CONFIG;
         if (!config || !config.enabled) return null;
         const esc = value => String(value || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-        const fronts = Array.isArray(config.frontDesigns) ? config.frontDesigns : [];
-        const frontBases = Array.isArray(config.frontBaseDesigns) ? config.frontBaseDesigns : [];
+        const combinations = config.frontCombinations || [];
+        const frontBases = [...new Set(combinations.map(c => c.base))].map(id => ({id, name: config.colors[id]}));
+        const availableFronts = () => combinations.filter(c => c.base === frontBases[fbi]?.id).map(c => ({id: c.ankh, name: config.colors[c.ankh], image: c.image}));
         const backs = Array.isArray(config.backDesigns) ? config.backDesigns : [];
         const materials = Array.isArray(config.materials) ? config.materials : [];
         let fi = 0, fbi = 0, bi = 0, mi = 0;
@@ -359,7 +360,7 @@ class ShopApp {
             '<div class="box-configurator-preview ' + (hasBg ? '' : 'is-placeholder') + '">' +
               (hasBg ? '<img class="box-preview-background" src="' + esc(config.background) + '" alt="Обе стороны шкатулки">' :
                 '<div class="box-preview-placeholder"><span>⚰</span><strong>Предпросмотр шкатулки</strong><small>Фоновое фото добавим позже</small></div>') +
-              (hasBg ? '<img class="box-preview-back" alt="Выбранная карта Таро" hidden><img class="box-preview-front-base" alt="Подложка под анкх" hidden><img class="box-preview-front" alt="Выбранный анкх" hidden>' : '') +
+              (hasBg ? '<img class="box-preview-back" alt="Выбранная карта Таро" hidden><img class="box-preview-front" alt="Выбранный анкх" hidden>' : '') +
             '</div>' +
             '<div class="box-configurator-controls">' +
               '<div class="box-configurator-control"><label>Выбор задника</label><div class="box-configurator-selector"><button type="button" class="box-configurator-arrow back-prev" aria-label="Предыдущий задник">‹</button><span class="box-configurator-value back-value"></span><button type="button" class="box-configurator-arrow back-next" aria-label="Следующий задник">›</button></div></div>' +
@@ -369,37 +370,40 @@ class ShopApp {
             '</div>' +
             '<div class="box-configurator-footer"><div class="box-configurator-price">' + (config.price == null ? 'Цена уточняется' : this.formatPrice(config.price)) + '</div><button type="button" class="box-configurator-add" disabled>Добавить в корзину</button><p class="box-configurator-hint"></p></div>';
         const frontImg = section.querySelector('.box-preview-front');
-        const frontBaseImg = section.querySelector('.box-preview-front-base');
+        
         const backImg = section.querySelector('.box-preview-back');
         const addBtn = section.querySelector('.box-configurator-add');
         const hint = section.querySelector('.box-configurator-hint');
         const update = () => {
+            const fronts = availableFronts();
             const front = fronts[fi], frontBase = frontBases[fbi], back = backs[bi], material = materials[mi];
             section.querySelector('.front-value').textContent = front ? front.name : 'Цвета добавим позже';
             section.querySelector('.back-value').textContent = back ? back.name : 'Дизайны добавим позже';
             section.querySelector('.base-value').textContent = frontBase ? frontBase.name : 'Варианты добавим позже';
             section.querySelector('.material-value').textContent = material ? material.name : 'Не задан';
-            if (frontImg) { frontImg.src = front && front.image ? front.image : ''; frontImg.hidden = !(front && front.image); }
-            if (frontBaseImg) { frontBaseImg.src = frontBase && frontBase.image ? frontBase.image : ''; frontBaseImg.hidden = !(frontBase && frontBase.image); }
-            if (backImg) { backImg.src = back && back.image ? back.image : ''; backImg.hidden = !(back && back.image); }
-            const ready = Boolean(config.background && front && front.image && frontBase && frontBase.image && back && back.image && material);
+            if (frontImg) { if (front?.image && frontImg.getAttribute('src') !== front.image) frontImg.src = front.image; frontImg.hidden = !front?.image; }
+            
+            if (backImg) { if (back?.image && backImg.getAttribute('src') !== back.image) backImg.src = back.image; backImg.hidden = !(back && back.image); }
+            const ready = Boolean(config.background && front && front.image && frontBase && back && back.image && material);
             addBtn.disabled = !ready || config.price == null;
-            hint.textContent = ready ? 'Выбранные параметры будут переданы в заказ.' : 'Заказ станет доступен после добавления фонового фото и всех трёх наборов PNG-дизайнов.';
+            hint.textContent = ready ? 'Выбранные параметры будут переданы в заказ.' : 'Заказ станет доступен после добавления фонового фото и необходимых PNG-дизайнов.';
         };
-        const bind = (key, list, get, set) => {
+        const bind = (key, source, get, set) => {
+            const listNow = () => typeof source === 'function' ? source() : source;
+            const list = listNow();
             const prev = section.querySelector('.' + key + '-prev');
             const next = section.querySelector('.' + key + '-next');
             [prev, next].forEach(button => { if (button) button.disabled = list.length < 2; });
-            if (prev) prev.addEventListener('click', () => { if (!list.length) return; set((get() - 1 + list.length) % list.length); update(); });
-            if (next) next.addEventListener('click', () => { if (!list.length) return; set((get() + 1) % list.length); update(); });
+            if (prev) prev.addEventListener('click', () => { const list = listNow(); if (!list.length) return; set((get() - 1 + list.length) % list.length); update(); });
+            if (next) next.addEventListener('click', () => { const list = listNow(); if (!list.length) return; set((get() + 1) % list.length); update(); });
         };
         bind('back', backs, () => bi, value => { bi = value; });
-        bind('front', fronts, () => fi, value => { fi = value; });
-        bind('base', frontBases, () => fbi, value => { fbi = value; });
+        bind('front', availableFronts, () => fi, value => { fi = value; });
+        bind('base', frontBases, () => fbi, value => { const old = availableFronts()[fi]?.id; fbi = value; fi = Math.max(0, availableFronts().findIndex(c => c.id === old)); });
         bind('material', materials, () => mi, value => { mi = value; });
         addBtn.addEventListener('click', () => this.addConfiguredBoxToCart({
             productId: config.productId, productName: config.productName, price: config.price,
-            background: config.background, front: fronts[fi], frontBase: frontBases[fbi], back: backs[bi], material: materials[mi]
+            background: config.background, front: availableFronts()[fi], frontBase: frontBases[fbi], back: backs[bi], material: materials[mi]
         }));
         update();
         return section;
@@ -408,7 +412,7 @@ class ShopApp {
     addConfiguredBoxToCart(selection) {
         const configuration = { front: selection.front.name, frontBase: selection.frontBase.name, back: selection.back.name, material: selection.material.name };
         const product = {
-            id: [selection.productId, configuration.front, configuration.back, configuration.material].join('|'),
+            id: [selection.productId, configuration.frontBase, configuration.front, configuration.back, configuration.material].join('|'),
             name: selection.productName, description: 'Индивидуальная конфигурация шкатулки',
             category: 'Шкатулки', price: selection.price,
             photo: selection.background ? [selection.background] : [], configuration
