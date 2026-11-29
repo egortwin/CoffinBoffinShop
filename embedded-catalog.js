@@ -19,7 +19,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Носферату розовый. Пластик PLA",
     "price": 600,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqJ.jpg","https://i.yapx.cc/eYcqK.jpg","https://i.yapx.cc/eYcqL.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -30,7 +30,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серые Лики. Пластик PETG",
     "price": 600,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqM.jpg","https://i.yapx.cc/eYcqN.jpg","https://i.yapx.cc/eYcqO.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -41,7 +41,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серая Смерть. Пластик PLA",
     "price": 600,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqP.jpg","https://i.yapx.cc/eYcqQ.jpg","https://i.yapx.cc/eYcqR.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -52,7 +52,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серый Носферату. Пластик PETG",
     "price": 600,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqS.jpg","https://i.yapx.cc/eYcqT.jpg","https://i.yapx.cc/eYcqU.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -63,7 +63,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Красный Анкх. Пластик PLA",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqV.jpg","https://i.yapx.cc/eYcqW.jpg","https://i.yapx.cc/eYcqX.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -74,7 +74,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Розовый Анкх. Пластик PLA",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqY.jpg","https://i.yapx.cc/eYcqZ.jpg","https://i.yapx.cc/eYcqa.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -85,7 +85,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Черный Анкх. Пластик PLA",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.cc/eYcqc.jpg","https://i.yapx.cc/eYcqd.jpg","https://i.yapx.cc/eYcqe.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -97,7 +97,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Белый, Черный Анкх. Пластик PETG",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.ru/eYkQH.jpg","https://i.yapx.ru/eYkQI.jpg","https://i.yapx.ru/eYkQJ.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -109,7 +109,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Белый, Фиолетвый Анкх. Пластик PETG",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.ru/eYkSf.jpg","https://i.yapx.ru/eYkSi.jpg","https://i.yapx.ru/eYkSj.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -121,7 +121,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Прозрачный, Красный Анкх. Пластик PETG",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.ru/eYkSk.jpg","https://i.yapx.ru/eYkSo.jpg","https://i.yapx.ru/eYkSq.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -133,7 +133,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Красный, Белый Анкх. Пластик PETG",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.ru/eYkSr.jpg","https://i.yapx.ru/eYkSu.jpg","https://i.yapx.ru/eYkSv.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -144,7 +144,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Флуоресцентный, Фиолетвый Анкх. Пластик PETG",
     "price": 500,
-    "photo": [],
+    "photo": ["https://i.yapx.ru/eYkSw.jpg","https://i.yapx.ru/eYkSy.jpg","https://i.yapx.ru/eYkSz.jpg"],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
