@@ -9,11 +9,7 @@ const CATEGORIES = [
 "name": "Замок накладной ГРАНИТ",
 "description": "Накладной сувальдный замок, сталь 4 шт., диаметр 18 мм.",
 "price": 2527.72,
-"photo": [
-    "https://i.yapx.ru/eYaCd.png",
-    "https://i.yapx.ru/eYaCe.png",
-    "https://i.yapx.ru/eYaCf.png"
-  ],
+"photo": [],
 "category": "Замки и фурнитура",
 "inStock": true,
 "popular": true
@@ -24,7 +20,7 @@ const CATEGORIES = [
 "name": "Замок накладной ГРАНИТ никель",
 "description": "Накладной сувальдный замок, никелированный, с защитной шторкой.",
 "price": 2527.72,
-"photo": "https://example.com/images/zamok_granit_nikel.jpg ",
+"photo": [],
 "category": "Замки и фурнитура",
 "inStock": true,
 "popular": true
@@ -35,7 +31,7 @@ const CATEGORIES = [
 "name": "Стандарт ЗВ1-08A-B СТ без ц/мех..б/о",
 "description": "Врезной замок без ручек, стандартная модель.",
 "price": 467.45,
-"photo": "https://example.com/images/zamok_standart_zv1_08a.jpg ",
+"photo": [],
 "category": "Замки и фурнитура",
 "inStock": true,
 "popular": false

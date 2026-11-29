@@ -19,7 +19,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Носферату розовый. Пластик PLA",
     "price": 600,
-    "photo": ["https://i.yapx.cc/eYcqJ.jpg","https://i.yapx.cc/eYcqK.jpg","https://i.yapx.cc/eYcqL.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -30,7 +30,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серые Лики. Пластик PETG",
     "price": 600,
-    "photo": ["https://i.yapx.cc/eYcqM.jpg","https://i.yapx.cc/eYcqN.jpg","https://i.yapx.cc/eYcqO.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -41,7 +41,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серая Смерть. Пластик PLA",
     "price": 600,
-    "photo": ["https://i.yapx.cc/eYcqP.jpg","https://i.yapx.cc/eYcqQ.jpg","https://i.yapx.cc/eYcqR.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -52,7 +52,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр EMBER II",
     "description": "Футляр для зажигалки BIC. Серый Носферату. Пластик PETG",
     "price": 600,
-    "photo": ["https://i.yapx.cc/eYcqS.jpg","https://i.yapx.cc/eYcqT.jpg","https://i.yapx.cc/eYcqU.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -63,7 +63,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Красный Анкх. Пластик PLA",
     "price": 500,
-    "photo": ["https://i.yapx.cc/eYcqV.jpg","https://i.yapx.cc/eYcqW.jpg","https://i.yapx.cc/eYcqX.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -74,7 +74,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Розовый Анкх. Пластик PLA",
     "price": 500,
-    "photo": ["https://i.yapx.cc/eYcqY.jpg","https://i.yapx.cc/eYcqZ.jpg","https://i.yapx.cc/eYcqa.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -85,7 +85,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Черный, Черный Анкх. Пластик PLA",
     "price": 500,
-    "photo": ["https://i.yapx.cc/eYcqc.jpg","https://i.yapx.cc/eYcqd.jpg","https://i.yapx.cc/eYcqe.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -97,7 +97,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Белый, Черный Анкх. Пластик PETG",
     "price": 500,
-    "photo": ["https://i.yapx.ru/eYkQH.jpg","https://i.yapx.ru/eYkQI.jpg","https://i.yapx.ru/eYkQJ.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -109,7 +109,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Белый, Фиолетвый Анкх. Пластик PETG",
     "price": 500,
-    "photo": ["https://i.yapx.ru/eYkSf.jpg","https://i.yapx.ru/eYkSi.jpg","https://i.yapx.ru/eYkSj.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -121,7 +121,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Прозрачный, Красный Анкх. Пластик PETG",
     "price": 500,
-    "photo": ["https://i.yapx.ru/eYkSk.jpg","https://i.yapx.ru/eYkSo.jpg","https://i.yapx.ru/eYkSq.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -133,7 +133,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Красный, Белый Анкх. Пластик PETG",
     "price": 500,
-    "photo": ["https://i.yapx.ru/eYkSr.jpg","https://i.yapx.ru/eYkSu.jpg","https://i.yapx.ru/eYkSv.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -144,7 +144,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Футляр ASHES II",
     "description": "Футляр для зажигалки BIC. Флуоресцентный, Фиолетвый Анкх. Пластик PETG",
     "price": 500,
-    "photo": ["https://i.yapx.ru/eYkSw.jpg","https://i.yapx.ru/eYkSy.jpg","https://i.yapx.ru/eYkSz.jpg"],
+    "photo": [],
     "category": "Футляры для зажигалок",
     "inStock": true,
     "popular": false
@@ -156,7 +156,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — чёрная",
     "description": "Брелок в виде мышки в гробике, Черная. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.cc/eYcqf.jpg","https://i.yapx.cc/eYcqg.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
@@ -167,7 +167,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — Тыква",
     "description": "Брелок в виде мышки в гробике, Коричневая Тыква. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.cc/eYcqi.jpg","https://i.yapx.cc/eYcqj.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
@@ -178,7 +178,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — Коричневая",
     "description": "Брелок в виде мышки в гробике, Коричневая. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.cc/eYcqk.jpg","https://i.yapx.cc/eYcqn.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
@@ -189,7 +189,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — прозрачная",
     "description": "Брелок в виде мышки в гробике, Прозрачная. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.ru/eYkQA.jpg","https://i.yapx.ru/eYkQB.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
@@ -200,7 +200,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — розовая",
     "description": "Брелок в виде мышки в гробике, Розовая. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.ru/eYkQD.jpg","https://i.yapx.ru/eYkQE.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
@@ -211,7 +211,7 @@ window.EMBEDDED_CATALOG = [
     "name": "Мышка в гробике — желтая",
     "description": "Брелок в виде мышки в гробике, желтая. Пластик PETG.",
     "price": 300,
-    "photo": ["https://i.yapx.ru/eYkQF.jpg","https://i.yapx.ru/eYkQG.jpg"],
+    "photo": [],
     "category": "Брелоки",
     "inStock": true,
     "popular": false
